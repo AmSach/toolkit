@@ -25,8 +25,7 @@ describe('getOffsetPosition', () => {
 
   test('returns the correct offset position for an element', () => {
     const offset = getOffsetPosition(child)
-    // 浏览器环境TODO
-    // expect(offset.left).toBe(25)
-    // expect(offset.top).toBe(25)
+    expect(offset.left).toBeCloseTo(25, 0)
+    expect(offset.top).toBeCloseTo(25, 0)
   })
 })
