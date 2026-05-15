@@ -27,8 +27,7 @@ describe('getBoundingClientPosition', () => {
 
   test('returns the correct bounding client for an element', () => {
     const bounds = getBoundingClientPosition(child)
-    // 浏览器环境TODO
-    // expect(bounds.x).toBe(75)
-    // expect(bounds.y).toBe(75)
+    expect(bounds.x).toBeCloseTo(75, 0)
+    expect(bounds.y).toBeCloseTo(75, 0)
   })
 })
